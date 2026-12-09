@@ -1,0 +1,121 @@
+country,date,revenue,purchases,views
+EIRE,2025-01-01,120.0,1,100
+EIRE,2025-01-07,201.0,1,130
+EIRE,2025-01-13,282.0,1,160
+EIRE,2025-01-19,363.0,1,190
+EIRE,2025-01-25,444.0,1,220
+EIRE,2025-02-03,125.0,1,250
+EIRE,2025-02-09,206.0,1,280
+EIRE,2025-02-15,287.0,1,310
+EIRE,2025-02-21,368.0,1,340
+EIRE,2025-02-27,449.0,1,120
+EIRE,2025-03-05,130.0,1,150
+EIRE,2025-03-11,211.0,1,180
+EIRE,2025-03-17,292.0,1,210
+EIRE,2025-03-23,373.0,1,240
+EIRE,2025-04-01,454.0,1,270
+EIRE,2025-04-07,135.0,1,300
+EIRE,2025-04-13,216.0,1,330
+EIRE,2025-04-19,297.0,1,110
+EIRE,2025-04-25,378.0,1,140
+EIRE,2025-05-03,459.0,1,170
+Germany,2025-01-04,160.5,1,115
+Germany,2025-01-10,241.5,1,145
+Germany,2025-01-16,322.5,1,175
+Germany,2025-01-22,403.5,1,205
+Germany,2025-01-28,484.5,1,235
+Germany,2025-02-06,165.5,1,265
+Germany,2025-02-12,246.5,1,295
+Germany,2025-02-18,327.5,1,325
+Germany,2025-02-24,408.5,1,105
+Germany,2025-03-02,489.5,1,135
+Germany,2025-03-08,170.5,1,165
+Germany,2025-03-14,251.5,1,195
+Germany,2025-03-20,332.5,1,225
+Germany,2025-03-26,413.5,1,255
+Germany,2025-04-04,494.5,1,285
+Germany,2025-04-10,175.5,1,315
+Germany,2025-04-16,256.5,1,345
+Germany,2025-04-22,337.5,1,125
+Germany,2025-04-28,418.5,1,155
+Germany,2025-05-06,499.5,1,185
+United Kingdom,2025-01-02,133.5,1,105
+United Kingdom,2025-01-03,147.0,1,110
+United Kingdom,2025-01-05,174.0,1,120
+United Kingdom,2025-01-06,187.5,1,125
+United Kingdom,2025-01-08,214.5,1,135
+United Kingdom,2025-01-09,228.0,1,140
+United Kingdom,2025-01-11,255.0,1,150
+United Kingdom,2025-01-12,268.5,1,155
+United Kingdom,2025-01-14,295.5,1,165
+United Kingdom,2025-01-15,309.0,1,170
+United Kingdom,2025-01-17,336.0,1,180
+United Kingdom,2025-01-18,349.5,1,185
+United Kingdom,2025-01-20,376.5,1,195
+United Kingdom,2025-01-21,390.0,1,200
+United Kingdom,2025-01-23,417.0,1,210
+United Kingdom,2025-01-24,430.5,1,215
+United Kingdom,2025-01-26,457.5,1,225
+United Kingdom,2025-01-27,471.0,1,230
+United Kingdom,2025-02-01,498.0,1,240
+United Kingdom,2025-02-02,511.5,1,245
+United Kingdom,2025-02-04,138.5,1,255
+United Kingdom,2025-02-05,152.0,1,260
+United Kingdom,2025-02-07,179.0,1,270
+United Kingdom,2025-02-08,192.5,1,275
+United Kingdom,2025-02-10,219.5,1,285
+United Kingdom,2025-02-11,233.0,1,290
+United Kingdom,2025-02-13,260.0,1,300
+United Kingdom,2025-02-14,273.5,1,305
+United Kingdom,2025-02-16,300.5,1,315
+United Kingdom,2025-02-17,314.0,1,320
+United Kingdom,2025-02-19,341.0,1,330
+United Kingdom,2025-02-20,354.5,1,335
+United Kingdom,2025-02-22,381.5,1,345
+United Kingdom,2025-02-23,395.0,1,100
+United Kingdom,2025-02-25,422.0,1,110
+United Kingdom,2025-02-26,435.5,1,115
+United Kingdom,2025-02-28,462.5,1,125
+United Kingdom,2025-03-01,476.0,1,130
+United Kingdom,2025-03-03,503.0,1,140
+United Kingdom,2025-03-04,516.5,1,145
+United Kingdom,2025-03-06,143.5,1,155
+United Kingdom,2025-03-07,157.0,1,160
+United Kingdom,2025-03-09,184.0,1,170
+United Kingdom,2025-03-10,197.5,1,175
+United Kingdom,2025-03-12,224.5,1,185
+United Kingdom,2025-03-13,238.0,1,190
+United Kingdom,2025-03-15,265.0,1,200
+United Kingdom,2025-03-16,278.5,1,205
+United Kingdom,2025-03-18,305.5,1,215
+United Kingdom,2025-03-19,319.0,1,220
+United Kingdom,2025-03-21,346.0,1,230
+United Kingdom,2025-03-22,359.5,1,235
+United Kingdom,2025-03-24,386.5,1,245
+United Kingdom,2025-03-25,400.0,1,250
+United Kingdom,2025-03-27,427.0,1,260
+United Kingdom,2025-03-28,440.5,1,265
+United Kingdom,2025-04-02,467.5,1,275
+United Kingdom,2025-04-03,481.0,1,280
+United Kingdom,2025-04-05,508.0,1,290
+United Kingdom,2025-04-06,121.5,1,295
+United Kingdom,2025-04-08,148.5,1,305
+United Kingdom,2025-04-09,162.0,1,310
+United Kingdom,2025-04-11,189.0,1,320
+United Kingdom,2025-04-12,202.5,1,325
+United Kingdom,2025-04-14,229.5,1,335
+United Kingdom,2025-04-15,243.0,1,340
+United Kingdom,2025-04-17,270.0,1,100
+United Kingdom,2025-04-18,283.5,1,105
+United Kingdom,2025-04-20,310.5,1,115
+United Kingdom,2025-04-21,324.0,1,120
+United Kingdom,2025-04-23,351.0,1,130
+United Kingdom,2025-04-24,364.5,1,135
+United Kingdom,2025-04-26,391.5,1,145
+United Kingdom,2025-04-27,405.0,1,150
+United Kingdom,2025-05-01,432.0,1,160
+United Kingdom,2025-05-02,445.5,1,165
+United Kingdom,2025-05-04,472.5,1,175
+United Kingdom,2025-05-05,486.0,1,180
+United Kingdom,2025-05-07,513.0,1,190
+United Kingdom,2025-05-08,126.5,1,195

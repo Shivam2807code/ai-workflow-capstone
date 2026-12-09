@@ -1,0 +1,1202 @@
+[
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 1,
+    "day": 1,
+    "invoice": "INV-1000",
+    "StreamID": "STR-0",
+    "TimesViewed": 100,
+    "total_price": 120.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 1,
+    "day": 2,
+    "invoice": "INV-1001",
+    "StreamID": "STR-1",
+    "TimesViewed": 105,
+    "total_price": 133.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 1,
+    "day": 3,
+    "invoice": "INV-1002",
+    "StreamID": "STR-2",
+    "TimesViewed": 110,
+    "total_price": 147.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 1,
+    "day": 4,
+    "invoice": "INV-1003",
+    "StreamID": "STR-3",
+    "TimesViewed": 115,
+    "total_price": 160.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 1,
+    "day": 5,
+    "invoice": "INV-1004",
+    "StreamID": "STR-4",
+    "TimesViewed": 120,
+    "total_price": 174.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 1,
+    "day": 6,
+    "invoice": "INV-1005",
+    "StreamID": "STR-5",
+    "TimesViewed": 125,
+    "total_price": 187.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 1,
+    "day": 7,
+    "invoice": "INV-1006",
+    "StreamID": "STR-6",
+    "TimesViewed": 130,
+    "total_price": 201.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 1,
+    "day": 8,
+    "invoice": "INV-1007",
+    "StreamID": "STR-7",
+    "TimesViewed": 135,
+    "total_price": 214.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 1,
+    "day": 9,
+    "invoice": "INV-1008",
+    "StreamID": "STR-8",
+    "TimesViewed": 140,
+    "total_price": 228.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 1,
+    "day": 10,
+    "invoice": "INV-1009",
+    "StreamID": "STR-9",
+    "TimesViewed": 145,
+    "total_price": 241.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 1,
+    "day": 11,
+    "invoice": "INV-1010",
+    "StreamID": "STR-10",
+    "TimesViewed": 150,
+    "total_price": 255.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 1,
+    "day": 12,
+    "invoice": "INV-1011",
+    "StreamID": "STR-11",
+    "TimesViewed": 155,
+    "total_price": 268.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 1,
+    "day": 13,
+    "invoice": "INV-1012",
+    "StreamID": "STR-12",
+    "TimesViewed": 160,
+    "total_price": 282.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 1,
+    "day": 14,
+    "invoice": "INV-1013",
+    "StreamID": "STR-13",
+    "TimesViewed": 165,
+    "total_price": 295.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 1,
+    "day": 15,
+    "invoice": "INV-1014",
+    "StreamID": "STR-14",
+    "TimesViewed": 170,
+    "total_price": 309.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 1,
+    "day": 16,
+    "invoice": "INV-1015",
+    "StreamID": "STR-0",
+    "TimesViewed": 175,
+    "total_price": 322.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 1,
+    "day": 17,
+    "invoice": "INV-1016",
+    "StreamID": "STR-1",
+    "TimesViewed": 180,
+    "total_price": 336.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 1,
+    "day": 18,
+    "invoice": "INV-1017",
+    "StreamID": "STR-2",
+    "TimesViewed": 185,
+    "total_price": 349.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 1,
+    "day": 19,
+    "invoice": "INV-1018",
+    "StreamID": "STR-3",
+    "TimesViewed": 190,
+    "total_price": 363.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 1,
+    "day": 20,
+    "invoice": "INV-1019",
+    "StreamID": "STR-4",
+    "TimesViewed": 195,
+    "total_price": 376.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 1,
+    "day": 21,
+    "invoice": "INV-1020",
+    "StreamID": "STR-5",
+    "TimesViewed": 200,
+    "total_price": 390.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 1,
+    "day": 22,
+    "invoice": "INV-1021",
+    "StreamID": "STR-6",
+    "TimesViewed": 205,
+    "total_price": 403.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 1,
+    "day": 23,
+    "invoice": "INV-1022",
+    "StreamID": "STR-7",
+    "TimesViewed": 210,
+    "total_price": 417.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 1,
+    "day": 24,
+    "invoice": "INV-1023",
+    "StreamID": "STR-8",
+    "TimesViewed": 215,
+    "total_price": 430.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 1,
+    "day": 25,
+    "invoice": "INV-1024",
+    "StreamID": "STR-9",
+    "TimesViewed": 220,
+    "total_price": 444.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 1,
+    "day": 26,
+    "invoice": "INV-1025",
+    "StreamID": "STR-10",
+    "TimesViewed": 225,
+    "total_price": 457.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 1,
+    "day": 27,
+    "invoice": "INV-1026",
+    "StreamID": "STR-11",
+    "TimesViewed": 230,
+    "total_price": 471.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 1,
+    "day": 28,
+    "invoice": "INV-1027",
+    "StreamID": "STR-12",
+    "TimesViewed": 235,
+    "total_price": 484.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 1,
+    "invoice": "INV-1028",
+    "StreamID": "STR-13",
+    "TimesViewed": 240,
+    "total_price": 498.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 2,
+    "invoice": "INV-1029",
+    "StreamID": "STR-14",
+    "TimesViewed": 245,
+    "total_price": 511.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 2,
+    "day": 3,
+    "invoice": "INV-1030",
+    "StreamID": "STR-0",
+    "TimesViewed": 250,
+    "total_price": 125.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 4,
+    "invoice": "INV-1031",
+    "StreamID": "STR-1",
+    "TimesViewed": 255,
+    "total_price": 138.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 5,
+    "invoice": "INV-1032",
+    "StreamID": "STR-2",
+    "TimesViewed": 260,
+    "total_price": 152.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 2,
+    "day": 6,
+    "invoice": "INV-1033",
+    "StreamID": "STR-3",
+    "TimesViewed": 265,
+    "total_price": 165.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 7,
+    "invoice": "INV-1034",
+    "StreamID": "STR-4",
+    "TimesViewed": 270,
+    "total_price": 179.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 8,
+    "invoice": "INV-1035",
+    "StreamID": "STR-5",
+    "TimesViewed": 275,
+    "total_price": 192.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 2,
+    "day": 9,
+    "invoice": "INV-1036",
+    "StreamID": "STR-6",
+    "TimesViewed": 280,
+    "total_price": 206.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 10,
+    "invoice": "INV-1037",
+    "StreamID": "STR-7",
+    "TimesViewed": 285,
+    "total_price": 219.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 11,
+    "invoice": "INV-1038",
+    "StreamID": "STR-8",
+    "TimesViewed": 290,
+    "total_price": 233.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 2,
+    "day": 12,
+    "invoice": "INV-1039",
+    "StreamID": "STR-9",
+    "TimesViewed": 295,
+    "total_price": 246.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 13,
+    "invoice": "INV-1040",
+    "StreamID": "STR-10",
+    "TimesViewed": 300,
+    "total_price": 260.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 14,
+    "invoice": "INV-1041",
+    "StreamID": "STR-11",
+    "TimesViewed": 305,
+    "total_price": 273.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 2,
+    "day": 15,
+    "invoice": "INV-1042",
+    "StreamID": "STR-12",
+    "TimesViewed": 310,
+    "total_price": 287.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 16,
+    "invoice": "INV-1043",
+    "StreamID": "STR-13",
+    "TimesViewed": 315,
+    "total_price": 300.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 17,
+    "invoice": "INV-1044",
+    "StreamID": "STR-14",
+    "TimesViewed": 320,
+    "total_price": 314.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 2,
+    "day": 18,
+    "invoice": "INV-1045",
+    "StreamID": "STR-0",
+    "TimesViewed": 325,
+    "total_price": 327.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 19,
+    "invoice": "INV-1046",
+    "StreamID": "STR-1",
+    "TimesViewed": 330,
+    "total_price": 341.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 20,
+    "invoice": "INV-1047",
+    "StreamID": "STR-2",
+    "TimesViewed": 335,
+    "total_price": 354.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 2,
+    "day": 21,
+    "invoice": "INV-1048",
+    "StreamID": "STR-3",
+    "TimesViewed": 340,
+    "total_price": 368.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 22,
+    "invoice": "INV-1049",
+    "StreamID": "STR-4",
+    "TimesViewed": 345,
+    "total_price": 381.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 23,
+    "invoice": "INV-1050",
+    "StreamID": "STR-5",
+    "TimesViewed": 100,
+    "total_price": 395.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 2,
+    "day": 24,
+    "invoice": "INV-1051",
+    "StreamID": "STR-6",
+    "TimesViewed": 105,
+    "total_price": 408.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 25,
+    "invoice": "INV-1052",
+    "StreamID": "STR-7",
+    "TimesViewed": 110,
+    "total_price": 422.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 26,
+    "invoice": "INV-1053",
+    "StreamID": "STR-8",
+    "TimesViewed": 115,
+    "total_price": 435.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 2,
+    "day": 27,
+    "invoice": "INV-1054",
+    "StreamID": "STR-9",
+    "TimesViewed": 120,
+    "total_price": 449.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 2,
+    "day": 28,
+    "invoice": "INV-1055",
+    "StreamID": "STR-10",
+    "TimesViewed": 125,
+    "total_price": 462.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 1,
+    "invoice": "INV-1056",
+    "StreamID": "STR-11",
+    "TimesViewed": 130,
+    "total_price": 476.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 3,
+    "day": 2,
+    "invoice": "INV-1057",
+    "StreamID": "STR-12",
+    "TimesViewed": 135,
+    "total_price": 489.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 3,
+    "invoice": "INV-1058",
+    "StreamID": "STR-13",
+    "TimesViewed": 140,
+    "total_price": 503.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 4,
+    "invoice": "INV-1059",
+    "StreamID": "STR-14",
+    "TimesViewed": 145,
+    "total_price": 516.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 3,
+    "day": 5,
+    "invoice": "INV-1060",
+    "StreamID": "STR-0",
+    "TimesViewed": 150,
+    "total_price": 130.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 6,
+    "invoice": "INV-1061",
+    "StreamID": "STR-1",
+    "TimesViewed": 155,
+    "total_price": 143.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 7,
+    "invoice": "INV-1062",
+    "StreamID": "STR-2",
+    "TimesViewed": 160,
+    "total_price": 157.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 3,
+    "day": 8,
+    "invoice": "INV-1063",
+    "StreamID": "STR-3",
+    "TimesViewed": 165,
+    "total_price": 170.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 9,
+    "invoice": "INV-1064",
+    "StreamID": "STR-4",
+    "TimesViewed": 170,
+    "total_price": 184.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 10,
+    "invoice": "INV-1065",
+    "StreamID": "STR-5",
+    "TimesViewed": 175,
+    "total_price": 197.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 3,
+    "day": 11,
+    "invoice": "INV-1066",
+    "StreamID": "STR-6",
+    "TimesViewed": 180,
+    "total_price": 211.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 12,
+    "invoice": "INV-1067",
+    "StreamID": "STR-7",
+    "TimesViewed": 185,
+    "total_price": 224.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 13,
+    "invoice": "INV-1068",
+    "StreamID": "STR-8",
+    "TimesViewed": 190,
+    "total_price": 238.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 3,
+    "day": 14,
+    "invoice": "INV-1069",
+    "StreamID": "STR-9",
+    "TimesViewed": 195,
+    "total_price": 251.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 15,
+    "invoice": "INV-1070",
+    "StreamID": "STR-10",
+    "TimesViewed": 200,
+    "total_price": 265.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 16,
+    "invoice": "INV-1071",
+    "StreamID": "STR-11",
+    "TimesViewed": 205,
+    "total_price": 278.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 3,
+    "day": 17,
+    "invoice": "INV-1072",
+    "StreamID": "STR-12",
+    "TimesViewed": 210,
+    "total_price": 292.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 18,
+    "invoice": "INV-1073",
+    "StreamID": "STR-13",
+    "TimesViewed": 215,
+    "total_price": 305.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 19,
+    "invoice": "INV-1074",
+    "StreamID": "STR-14",
+    "TimesViewed": 220,
+    "total_price": 319.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 3,
+    "day": 20,
+    "invoice": "INV-1075",
+    "StreamID": "STR-0",
+    "TimesViewed": 225,
+    "total_price": 332.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 21,
+    "invoice": "INV-1076",
+    "StreamID": "STR-1",
+    "TimesViewed": 230,
+    "total_price": 346.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 22,
+    "invoice": "INV-1077",
+    "StreamID": "STR-2",
+    "TimesViewed": 235,
+    "total_price": 359.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 3,
+    "day": 23,
+    "invoice": "INV-1078",
+    "StreamID": "STR-3",
+    "TimesViewed": 240,
+    "total_price": 373.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 24,
+    "invoice": "INV-1079",
+    "StreamID": "STR-4",
+    "TimesViewed": 245,
+    "total_price": 386.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 25,
+    "invoice": "INV-1080",
+    "StreamID": "STR-5",
+    "TimesViewed": 250,
+    "total_price": 400.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 3,
+    "day": 26,
+    "invoice": "INV-1081",
+    "StreamID": "STR-6",
+    "TimesViewed": 255,
+    "total_price": 413.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 27,
+    "invoice": "INV-1082",
+    "StreamID": "STR-7",
+    "TimesViewed": 260,
+    "total_price": 427.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 3,
+    "day": 28,
+    "invoice": "INV-1083",
+    "StreamID": "STR-8",
+    "TimesViewed": 265,
+    "total_price": 440.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 4,
+    "day": 1,
+    "invoice": "INV-1084",
+    "StreamID": "STR-9",
+    "TimesViewed": 270,
+    "total_price": 454.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 4,
+    "day": 2,
+    "invoice": "INV-1085",
+    "StreamID": "STR-10",
+    "TimesViewed": 275,
+    "total_price": 467.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 4,
+    "day": 3,
+    "invoice": "INV-1086",
+    "StreamID": "STR-11",
+    "TimesViewed": 280,
+    "total_price": 481.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 4,
+    "day": 4,
+    "invoice": "INV-1087",
+    "StreamID": "STR-12",
+    "TimesViewed": 285,
+    "total_price": 494.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 4,
+    "day": 5,
+    "invoice": "INV-1088",
+    "StreamID": "STR-13",
+    "TimesViewed": 290,
+    "total_price": 508.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 4,
+    "day": 6,
+    "invoice": "INV-1089",
+    "StreamID": "STR-14",
+    "TimesViewed": 295,
+    "total_price": 121.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 4,
+    "day": 7,
+    "invoice": "INV-1090",
+    "StreamID": "STR-0",
+    "TimesViewed": 300,
+    "total_price": 135.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 4,
+    "day": 8,
+    "invoice": "INV-1091",
+    "StreamID": "STR-1",
+    "TimesViewed": 305,
+    "total_price": 148.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 4,
+    "day": 9,
+    "invoice": "INV-1092",
+    "StreamID": "STR-2",
+    "TimesViewed": 310,
+    "total_price": 162.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 4,
+    "day": 10,
+    "invoice": "INV-1093",
+    "StreamID": "STR-3",
+    "TimesViewed": 315,
+    "total_price": 175.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 4,
+    "day": 11,
+    "invoice": "INV-1094",
+    "StreamID": "STR-4",
+    "TimesViewed": 320,
+    "total_price": 189.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 4,
+    "day": 12,
+    "invoice": "INV-1095",
+    "StreamID": "STR-5",
+    "TimesViewed": 325,
+    "total_price": 202.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 4,
+    "day": 13,
+    "invoice": "INV-1096",
+    "StreamID": "STR-6",
+    "TimesViewed": 330,
+    "total_price": 216.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 4,
+    "day": 14,
+    "invoice": "INV-1097",
+    "StreamID": "STR-7",
+    "TimesViewed": 335,
+    "total_price": 229.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 4,
+    "day": 15,
+    "invoice": "INV-1098",
+    "StreamID": "STR-8",
+    "TimesViewed": 340,
+    "total_price": 243.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 4,
+    "day": 16,
+    "invoice": "INV-1099",
+    "StreamID": "STR-9",
+    "TimesViewed": 345,
+    "total_price": 256.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 4,
+    "day": 17,
+    "invoice": "INV-1100",
+    "StreamID": "STR-10",
+    "TimesViewed": 100,
+    "total_price": 270.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 4,
+    "day": 18,
+    "invoice": "INV-1101",
+    "StreamID": "STR-11",
+    "TimesViewed": 105,
+    "total_price": 283.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 4,
+    "day": 19,
+    "invoice": "INV-1102",
+    "StreamID": "STR-12",
+    "TimesViewed": 110,
+    "total_price": 297.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 4,
+    "day": 20,
+    "invoice": "INV-1103",
+    "StreamID": "STR-13",
+    "TimesViewed": 115,
+    "total_price": 310.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 4,
+    "day": 21,
+    "invoice": "INV-1104",
+    "StreamID": "STR-14",
+    "TimesViewed": 120,
+    "total_price": 324.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 4,
+    "day": 22,
+    "invoice": "INV-1105",
+    "StreamID": "STR-0",
+    "TimesViewed": 125,
+    "total_price": 337.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 4,
+    "day": 23,
+    "invoice": "INV-1106",
+    "StreamID": "STR-1",
+    "TimesViewed": 130,
+    "total_price": 351.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 4,
+    "day": 24,
+    "invoice": "INV-1107",
+    "StreamID": "STR-2",
+    "TimesViewed": 135,
+    "total_price": 364.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 4,
+    "day": 25,
+    "invoice": "INV-1108",
+    "StreamID": "STR-3",
+    "TimesViewed": 140,
+    "total_price": 378.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 4,
+    "day": 26,
+    "invoice": "INV-1109",
+    "StreamID": "STR-4",
+    "TimesViewed": 145,
+    "total_price": 391.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 4,
+    "day": 27,
+    "invoice": "INV-1110",
+    "StreamID": "STR-5",
+    "TimesViewed": 150,
+    "total_price": 405.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 4,
+    "day": 28,
+    "invoice": "INV-1111",
+    "StreamID": "STR-6",
+    "TimesViewed": 155,
+    "total_price": 418.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 5,
+    "day": 1,
+    "invoice": "INV-1112",
+    "StreamID": "STR-7",
+    "TimesViewed": 160,
+    "total_price": 432.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 5,
+    "day": 2,
+    "invoice": "INV-1113",
+    "StreamID": "STR-8",
+    "TimesViewed": 165,
+    "total_price": 445.5
+  },
+  {
+    "country": "EIRE",
+    "year": 2025,
+    "month": 5,
+    "day": 3,
+    "invoice": "INV-1114",
+    "StreamID": "STR-9",
+    "TimesViewed": 170,
+    "total_price": 459.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 5,
+    "day": 4,
+    "invoice": "INV-1115",
+    "StreamID": "STR-10",
+    "TimesViewed": 175,
+    "total_price": 472.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 5,
+    "day": 5,
+    "invoice": "INV-1116",
+    "StreamID": "STR-11",
+    "TimesViewed": 180,
+    "total_price": 486.0
+  },
+  {
+    "country": "Germany",
+    "year": 2025,
+    "month": 5,
+    "day": 6,
+    "invoice": "INV-1117",
+    "StreamID": "STR-12",
+    "TimesViewed": 185,
+    "total_price": 499.5
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 5,
+    "day": 7,
+    "invoice": "INV-1118",
+    "StreamID": "STR-13",
+    "TimesViewed": 190,
+    "total_price": 513.0
+  },
+  {
+    "country": "United Kingdom",
+    "year": 2025,
+    "month": 5,
+    "day": 8,
+    "invoice": "INV-1119",
+    "StreamID": "STR-14",
+    "TimesViewed": 195,
+    "total_price": 126.5
+  }
+]
